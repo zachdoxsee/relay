@@ -1,0 +1,9 @@
+[submodule "akimbo"]
+	path = akimbo
+	url = https://github.com/zachdoxsee/akimbo.git
+[submodule "pass"]
+	path = pass
+	url = https://github.com/zachdoxsee/pass.git
+[submodule "eta"]
+	path = eta
+	url = https://github.com/zachdoxsee/build-estimates.git
